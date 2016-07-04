@@ -1,3 +1,5 @@
+**This is the third assignment used in the Fall 2015 Sections A, B, and C of LIS501. **
+
 # Assignment 3: Topical Poster and Annotated Bibliography  {#Asgt3 .task}
 
 ## Rationale {.context}
