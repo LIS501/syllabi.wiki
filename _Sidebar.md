@@ -1,3 +1,3 @@
 - Sidebar 1
-- Sidebar 2
+- [Assignments](Assignments)
 - Sidebar 3
