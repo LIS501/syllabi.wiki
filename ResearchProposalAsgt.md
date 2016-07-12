@@ -34,7 +34,7 @@ A list of useful resources will go here.
  - Pose a well-defined research question (extended abstract)
  - Literature background: annotated bibliography
  - Oral presentation on methods for investigating
- - Resarch design document
+ - Research design document
    - consider IRB
    - data collection
 
