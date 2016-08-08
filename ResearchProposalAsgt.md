@@ -12,7 +12,12 @@ A list of things to do and think about before starting the assignment will go he
 
 ## Tasks {.steps}  
 
-An enumerated list of the steps to complete the assignment will go here.
+1. Propose a research question that a professional or scholar in our field might want to investigate. Express it
+   as clearly and succintly as you can in one paragraph.
+2. Draft a one paragraph description of and justification for the research methods that you feel would be most
+   appropriate for investigating the question.
+3. Post these intial proposals as a message to the class discussion forum designated by your instructor for feedback
+   and suggestions on this assignment.
 
 ## Deliverables {.result}
 
