@@ -4,15 +4,20 @@
 
 ## Rationale {.context}
 
-This aim of this assignment is to acquaint you with the rudiments of res
+This aim of this assignment is to acquaint you with the rudiments of research design, and
+invite you to think about a topic you might investigate yourself, following up on the
+work in this class. This is part of your education because: 
 
-Librarians, archivists, and other professionals in our discipline
-conduct and publish both academic research and institutional
-evaluation studies.
+1. Librarians, archivists, and other professionals in our discipline
+   conduct and publish both academic research and institutional
+   evaluation studies.
 
-Understanding the aims and practices of academic and applied research
-is necessary for working in partnership with and in support of
-researchers in the communities we serve.
+2. Understanding the aims and practices of academic and applied research
+   is necessary for working in partnership with and in support of
+   researchers in the communities that we serve.
+
+3. Proposing an investigation of your own will sensitize you to design issues in published research
+   that you read in this and other LIS classes.
 
 ## Before you begin {.prereq}
 - Review the Purdue University resources on annotated bibliographies here:
