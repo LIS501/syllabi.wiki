@@ -4,7 +4,15 @@
 
 ## Rationale {.context}
 
-A Description of the background of a rationale for the assignment will go here.
+This aim of this assignment is to acquaint you with the rudiments of res
+
+Librarians, archivists, and other professionals in our discipline
+conduct and publish both academic research and institutional
+evaluation studies.
+
+Understanding the aims and practices of academic and applied research
+is necessary for working in partnership with and in support of
+researchers in the communities we serve.
 
 ## Before you begin {.prereq}
 - Review the Purdue University resources on annotated bibliographies here:
