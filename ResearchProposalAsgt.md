@@ -19,10 +19,13 @@ work in this class. This is part of your education because:
 3. Proposing an investigation of your own will sensitize you to design issues in published research
    that you read in this and other LIS classes.
 
-4. According to ALA’s Core Competences of Librarianship, "A person graduating from an ALA-accredited master’s program in library and information studies should know and, where appropriate, be able to employ: ...
-6A. The fundamentals of quantitative and qualitative research methods.
-6B. The central research findings and research literature of the field.
-6C. The principles and methods used to assess the actual and potential value of new research."
+4. According to ALA’s Core Competences of Librarianship, "A person
+   graduating from an ALA-accredited master’s program in library and
+   information studies should know and, where appropriate, be able to
+   employ: ...
+      6A. The fundamentals of quantitative and qualitative research methods.
+      6B. The central research findings and research literature of the field.
+      6C. The principles and methods used to assess the actual and potential value of new research."
 
 
 ## Before you begin {.prereq}
