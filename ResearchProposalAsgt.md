@@ -28,14 +28,30 @@ work in this class. This is part of your education because:
 - As background for the annotated bibliography, review the Purdue University resources on annotated bibliographies here: <https://owl.english.purdue.edu/owl/resource/614/01/> .
 
 ## Milestone Deliverables {.steps}
-# Research Question due LAB3DATE, to be posted to the class discussion forum designated by your instructor
-|Pose a research question. Your post should be a sentence or two (no more than a paragraph). Also provide feedback and suggestions to your classmates by replying to their posts.
 
-# Research Methods due LAB5DATE, to be posted to the class discussion forum designated by your instructor
-|Devise methods for addressing your research question and write a one paragraph description of an approach that you feel would be appropriate for investigating the question. Draw on and connect this to research methods discussed in class. Post no more than two paragraphs (research question paragraph, revised from LABDATE3 + new paragraph on research methods). Also provide feedback and suggestions to your classmates by replying to their posts.
+1. Research Question due LAB3DATE, to be posted to the class discussion forum designated by your instructor
+     - Pose a research question. Your post should be a sentence or two
+       (no more than a paragraph). Also provide feedback and
+       suggestions to your classmates by replying to their posts.
 
-# Resource List due LAB7DATE, to the class discussion forum designated by your instructor
-|Use Zotero to share 20 resources related to your research question and/or method. Your post should include a link to Zotero's RSS feed for the collection and 1-2 sentences. This could cover either how you found resources, types of items you are still looking for, or a very brief commentary about a resource you found interesting. Also provide feedback and suggestions to your classmates by replying to their posts.
+2. Research Methods due LAB5DATE, to be posted to the class discussion forum designated by your instructor
+     - Devise methods for addressing your research question and write
+       a one paragraph description of an approach that you feel would
+       be appropriate for investigating the question. Draw on and
+       connect this to research methods discussed in class. Post no
+       more than two paragraphs (research question paragraph, revised
+       from LABDATE3 + new paragraph on research methods). Also
+       provide feedback and suggestions to your classmates by replying
+       to their posts.
+
+3. Resource List due LAB7DATE, to the class discussion forum designated by your instructor
+     - Use Zotero to share 20 resources related to your research
+       question and/or method. Your post should include a link to
+       Zotero's RSS feed for the collection and 1-2 sentences. This
+       could cover either how you found resources, types of items you
+       are still looking for, or a very brief commentary about a
+       resource you found interesting. Also provide feedback and
+       suggestions to your classmates by replying to their posts.
 
 ## Final Deliverables  {.result}
 
