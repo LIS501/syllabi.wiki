@@ -19,6 +19,12 @@ work in this class. This is part of your education because:
 3. Proposing an investigation of your own will sensitize you to design issues in published research
    that you read in this and other LIS classes.
 
+4. According to ALA’s Core Competences of Librarianship, "A person graduating from an ALA-accredited master’s program in library and information studies should know and, where appropriate, be able to employ: ...
+6A. The fundamentals of quantitative and qualitative research methods.
+6B. The central research findings and research literature of the field.
+6C. The principles and methods used to assess the actual and potential value of new research."
+
+
 ## Before you begin {.prereq}
 - Think about any problems that interest you. How could they be formulated as research questions?
 - During the first four weeks of class, review the literature related to open questions in a part of
@@ -70,4 +76,3 @@ Present your project during one of the last two class meetings.
 -  [Walliman on defining the research problem](http://methods.sagepub.com/book/social-research-methods/n6.xml)
 -  [Purdue University resources on annotated bibliographies](https://owl.english.purdue.edu/owl/resource/614/01/)
 -  [Background readings on research methods](https://www.zotero.org/groups/lis501/items/collectionKey/7TJ9WWEE)
-
