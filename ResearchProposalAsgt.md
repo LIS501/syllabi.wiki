@@ -18,22 +18,26 @@ A Description of the background of a rationale for the assignment will go here.
 
 1.  Propose a research question that a professional or scholar in our field might want to investigate. Express it
     as clearly and succintly as you can in one paragraph.
-2.  Draft a one paragraph description of and justification for the research methods that you feel would be most
-    appropriate for investigating the question.    
-3.  No later than September 25, post these intial proposals as a
+2.  No later than LAB3DATE, post this formulation of the problem as a
     message to the class discussion forum designated by your
     instructor for feedback and suggestions on this assignment.
-4.  Using your earlier literature review as a basis, assemble a list of twenty resources that serve as the background for
+3.  Draft a one paragraph description of and justification for the research methods that you feel would be most
+    appropriate for investigating the question.    
+4.  No later than LAB5DATE, post this intial proposal to the
+    designated class discussion forum.
+5.  Using your earlier literature review as a basis, assemble a list of twenty resources that serve as the background for
     your research question.
-5.  For each resource, write an annotation that situates the work presented with respect to your research question.
-6.  Extend the two paragraph summary of your research question into a two page extended abstract. Focus on describing
+6.  After the LAB6DATE Zotero exercise, post a presentation of your resources, formatted by Zotero, to the class discussion
+    forum for this assignment. Make this post no later than LAB7DATE.
+7.  For each resource, write an annotation that situates the work presented with respect to your research question.
+8.  Develop the two paragraph summary of your research question into a two page extended abstract. Focus on describing
     and justifying the methods for investigating your research question.
-7.  Following the Purdue Writing Lab Guidelines, integrate revised annotations with
+9.  Following the Purdue Writing Lab Guidelines, integrate revised annotations with
     formatted entries as a document.
-8.  Prepare notes for a five minute presentation of your question.
-9.  Practice your presentation with a classmate or colleague outside
-    class. Five minute summaries are difficult.
-10. Sign up to present your project during one of the last two class meetings. 
+10. Prepare notes for a five minute presentation of your
+    question. Practice your presentation with a classmate or colleague
+    outside class. Five minute summaries are difficult.
+
 
 ## Deliverables {.result}
 
