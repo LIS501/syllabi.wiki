@@ -23,9 +23,9 @@ work in this class. This is part of your education because:
    graduating from an ALA-accredited master’s program in library and
    information studies should know and, where appropriate, be able to
    employ: ...
-      6A. The fundamentals of quantitative and qualitative research methods.
-      6B. The central research findings and research literature of the field.
-      6C. The principles and methods used to assess the actual and potential value of new research."
+      A. The fundamentals of quantitative and qualitative research methods.
+      B. The central research findings and research literature of the field.
+      C. The principles and methods used to assess the actual and potential value of new research."
 
 
 ## Before you begin {.prereq}
